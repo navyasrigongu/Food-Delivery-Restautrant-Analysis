@@ -1,9 +1,26 @@
-# Food-Delivery-Restautrant-Analysis
+
 # Food Delivery & Restaurant Analytics | Zomato Bangalore
 
 ## Project Overview
 
 This end-to-end data analytics project explores the Zomato Bangalore restaurant dataset to uncover market trends, competitive landscapes, customer preferences and potential business opportunities. The project leverages Python for data preprocessing and exploratory data analysis, along with Power BI for interactive business intelligence visualization.
+
+## Dataset Information
+
+This project utilizes the Zomato Bangalore Restaurants dataset to analyze restaurant market trends, customer preferences, competitive landscapes and pricing patterns.
+
+| Attribute | Description |
+|---|---|
+| Dataset Name | Zomato Bangalore Restaurants |
+| Data Source | Kaggle |
+| Total Records | 51,717 |
+| Total Columns | 17 |
+| File Format | CSV |
+| Geographic Coverage | Bangalore, India |
+| Key Attributes | Restaurant name, location, ratings, votes, cuisines, pricing and online ordering |
+
+**Download Dataset:** [Zomato Bangalore Restaurants Dataset](https://www.kaggle.com/datasets/himanshupoddar/zomato-bangalore-restaurants)
+
 
 ## Business Problem
 
